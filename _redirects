@@ -1,1 +1,10 @@
 https://videonookca.netlify.app/* https://videonook.ca/:splat 301!
+
+# Studio booking (videonook.ca/book) is served by the Rhythm Productions
+# client app. Only the booking pages, their assets and the booking API
+# are forwarded.
+/book          https://rp-client-upload.netlify.app/book            200!
+/book/*        https://rp-client-upload.netlify.app/book/:splat     200!
+/api/meet/*    https://rp-client-upload.netlify.app/api/meet/:splat 200!
+/_next/*       https://rp-client-upload.netlify.app/_next/:splat    200!
+/rp/*          https://rp-client-upload.netlify.app/rp/:splat       200!
